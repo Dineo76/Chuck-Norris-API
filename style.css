@@ -1,0 +1,51 @@
+body {
+background-image:url(pexels-francesco-ungaro-1671325.jpg) ;	
+background-repeat: no-repeat;
+	background-size: cover;
+	color: white;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-top: 10%;	
+    background-attachment: fixed;
+	
+}
+
+button {
+	background-color: rgb(122, 21, 37);
+	border-radius: 25px;
+	color: aliceblue;
+}
+
+button:hover {
+	background-color: rgb(157, 146, 146);
+	cursor: pointer;
+	color: aliceblue;
+}
+
+img {
+	border: 3px dotted darkred;
+}
+
+select {
+	margin-bottom: 5px;
+}
+
+#container {
+	width: 90%;
+	margin: auto;
+	padding: 25px;
+	max-width: 400px;
+	
+}
+
+#title,
+label {
+	text-shadow: -1px -1px 3px red, 1px 2px 1px black; 
+	padding: 5px;
+	width: 100%;
+}
+
+#display-joke {
+	background-color: rgb(187, 130, 130);
+	color: black;
+	padding: 25px;
+}
