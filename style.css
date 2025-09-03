@@ -6,7 +6,14 @@ background-repeat: no-repeat;
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     padding-top: 10%;	
     background-attachment: fixed;
+	display: flex;
+align-items: center;
+justify-content: center;
 	
+}
+
+nav{
+	background-color: bisque;
 }
 
 button {
@@ -49,3 +56,4 @@ label {
 	color: black;
 	padding: 25px;
 }
+

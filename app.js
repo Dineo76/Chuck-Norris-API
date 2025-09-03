@@ -1,4 +1,4 @@
-console.clear();
+// console.clear();
 
 const displayJoke = document.getElementById("display-joke");
 const category = document.getElementById("category");
@@ -47,7 +47,7 @@ async function fetchJoke() {
 			throw new Error("Request failed.");
 		}
 
-		const data = await results.json();
+		const data = await results.json();console.log(data)
 		displayJoke.textContent = data.value;
 		console.log(data.value);
 	} catch (error) {
@@ -55,3 +55,24 @@ async function fetchJoke() {
 		console.error(error);
 	}
 }
+
+const user =  JSON.parse(localStorage.getItem("loggedInUser"))
+        //Condition to make the page only accessible by logged in user
+        if(!user){
+            //Redirect to login
+            window.location.href= "login.html"
+        }else{
+            document.getElementById("welcome").innerText = "Hello" + user.username 
+        }
+
+        document.getElementById("logout").addEventListener("click", function(){
+            localStorage.removeItem("loggedInUser");
+            window.location.href="login.html";
+        })
+
+		// Move this function OUTSIDE so it's accessible globally
+		function handleLogout() {
+		  alert("You have been logged out.");
+		  localStorage.removeItem("loggedInUser"); // Optional: clear session
+		  window.location.href = "login.html"; // Redirect to login page
+		}
