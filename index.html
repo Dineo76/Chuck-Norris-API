@@ -4,17 +4,13 @@
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap"
-			rel="stylesheet"
-		/>
 		<link rel="stylesheet" href="style.css">
 		<script src="app.js" defer></script>
 		<title>Chuck Norris Well Wishes card</title>
 	</head>
 	<body>
+		
+     <p id="welcome"></p>
 		<div id="container">
 			<label for="category"> Select your category</label>
 			<select name="category" id="category" disabled>
@@ -33,8 +29,10 @@
 			</div>
 			<p id="display-joke"
 				>A Chuck Norris movie will touch your heart. Then it will rip it out of
-				your chest!</p
-			> </div
-		><!-- container -->
+				your chest!</p>
+				<button onclick="handleLogout()">Logout</button>
+			 </div>
+
+			
 	</body>
 </html>
