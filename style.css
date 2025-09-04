@@ -11,9 +11,36 @@ align-items: center;
 justify-content: center;
 	
 }
+.navbar-section{
+	display: flex;
+align-items: center;
 
-nav{
-	background-color: bisque;
+}	
+
+
+#nav{
+	position: fixed;
+	top: 0;
+	width: 100%;
+	/* eusures it's on top of the other elements */
+	z-index: 1000;  
+}
+nav {
+	background-color: rgb(76, 53, 26);
+}
+
+.nav-list{
+	text-align: center;
+	text-decoration: none;
+}
+
+nav a{
+	text-align: center;
+	text-decoration: none;
+}
+ .nav-list :hover{
+	color: green;
+
 }
 
 button {
@@ -57,3 +84,17 @@ label {
 	padding: 25px;
 }
 
+
+.nav-list {
+	list-style-type: none; /* removes bullets */
+	margin: 0;             /* removes default margin */
+	padding: 0;            /* removes default padding */
+	display: flex;         /* makes the items line up horizontally */
+	gap: 150px; 
+	padding: 10px;
+	justify-content: center;
+	
+	        
+  }
+
+  
