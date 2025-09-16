@@ -1,4 +1,4 @@
-// console.clear();
+console.clear();
 
 const displayJoke = document.getElementById("display-joke");
 const category = document.getElementById("category");

@@ -92,9 +92,12 @@ label {
 	display: flex;         /* makes the items line up horizontally */
 	gap: 150px; 
 	padding: 10px;
-	justify-content: center;
-	
+	justify-content: center;	
 	        
   }
 
-  
+   #welcome{
+	text-shadow: -1px -1px 3px red, 1px 2px 1px black; 
+	font-style: italic;
+  } 
+   

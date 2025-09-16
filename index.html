@@ -19,8 +19,12 @@
 			</nav>
 		</div>
 		
-     <p id="welcome"></p>
+		
+     
 		<div id="container">
+
+			<h2 id="welcome"></h2>
+			<!-- <h2 id="back">Welcome back!😀</h2> -->
 			<label for="category"> Select your category</label>
 			<select name="category" id="category" disabled>
 				<!-- 	<option value="1" selected>1</option> -->
@@ -41,6 +45,18 @@
 				your chest!</p>
 				<button onclick="handleLogout()">Logout</button>
 			 </div>
+
+			 <script>
+
+				if (localStorage.getItem("loggedIn") !== "true") {
+					window.location.href = "/login.html";
+				}else{
+				
+				const username = localStorage.getItem("username") || "Dineo";
+				document.getElementById("welcome").textContent = `Welcome back ${username}🤪`;
+				}
+			 
+			  </script>
 
 			 	
 	</body>
